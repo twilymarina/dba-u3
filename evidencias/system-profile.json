@@ -1,0 +1,143 @@
+[
+  {
+    "op": "update",
+    "ns": "comercial.clientes",
+    "command": {
+      "q": {
+        "_id": 1
+      },
+      "u": {
+        "$set": {
+          "telefono": "6670000000"
+        }
+      },
+      "multi": false,
+      "upsert": false
+    },
+    "keysExamined": 1,
+    "docsExamined": 1,
+    "nMatched": 1,
+    "nModified": 1,
+    "nUpserted": 0,
+    "keysInserted": 0,
+    "keysDeleted": 0,
+    "numYield": 0,
+    "locks": {
+      "ParallelBatchWriterMode": {
+        "acquireCount": {
+          "r": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          }
+        }
+      },
+      "FeatureCompatibilityVersion": {
+        "acquireCount": {
+          "r": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          },
+          "w": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          }
+        }
+      },
+      "ReplicationStateTransition": {
+        "acquireCount": {
+          "w": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          }
+        }
+      },
+      "Global": {
+        "acquireCount": {
+          "r": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          },
+          "w": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          }
+        }
+      },
+      "Database": {
+        "acquireCount": {
+          "w": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          }
+        }
+      },
+      "Collection": {
+        "acquireCount": {
+          "w": {
+            "high": 0,
+            "low": 1,
+            "unsigned": false
+          }
+        }
+      }
+    },
+    "flowControl": {
+      "acquireCount": {
+        "high": 0,
+        "low": 1,
+        "unsigned": false
+      }
+    },
+    "storage": {},
+    "cpuNanos": 5612372,
+    "millis": 5,
+    "planSummary": "IDHACK",
+    "planningTimeMicros": 1904,
+    "execStats": {
+      "stage": "UPDATE",
+      "nReturned": 0,
+      "executionTimeMillisEstimate": 0,
+      "works": 2,
+      "advanced": 0,
+      "needTime": 1,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "nMatched": 1,
+      "nWouldModify": 1,
+      "nWouldUpsert": 0,
+      "inputStage": {
+        "stage": "IDHACK",
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 0,
+        "works": 1,
+        "advanced": 1,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 1,
+        "isEOF": 1,
+        "keysExamined": 1,
+        "docsExamined": 1
+      }
+    },
+    "ts": "2026-11-17T04:23:55.648Z",
+    "client": "127.0.0.1",
+    "appName": "mongosh 2.14.2",
+    "allUsers": [
+      {
+        "user": "app_ventas",
+        "db": "comercial"
+      }
+    ],
+    "user": "app_ventas@comercial"
+  }
+]
