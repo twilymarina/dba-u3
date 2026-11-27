@@ -1,6 +1,7 @@
 # Las exportaciones de evidencias se generan localmente.
 # Si tu entrega se hace por Merge Request, tu profesor indicará qué archivos subir.
 evidencias/*
+!evidencias/12-solicitud-cambio.md
 !evidencias/README.md
 !evidencias/README-MONGODB.md
 .DS_Store
