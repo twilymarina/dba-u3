@@ -5,3 +5,19 @@ evidencias/*
 !evidencias/README.md
 !evidencias/README-MONGODB.md
 .DS_Store
+# Evidencias seleccionadas del LAB-03
+!evidencias/01-calidad.md
+!evidencias/02-responsables.md
+!evidencias/03-diccionario.md
+!evidencias/04-catalogo.md
+!evidencias/05-conservacion-lab03.md
+!evidencias/12-conciliacion-cambios.md
+!evidencias/E1-configuracion-postgresql.md
+!evidencias/E2-privilegios-postgresql.md
+!evidencias/E3-disparadores-postgresql.md
+!evidencias/E4-registros-auditoria-postgresql.md
+!evidencias/E5-conservacion-log-postgresql.md
+!evidencias/E5-extracto-log-redactado.txt
+!evidencias/E5-hash.sha256
+!evidencias/E6-evidencias-mongodb.md
+!evidencias/diccionario-clientes.csv

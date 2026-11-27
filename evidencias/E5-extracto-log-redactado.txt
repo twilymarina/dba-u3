@@ -1,0 +1,3 @@
+2026-11-26 20:05:59.694 CST [22508] postgres@comercial LOG: sentencia: ALTER TABLE public.clientes ADD COLUMN canal_alta VARCHAR(30);
+
+2026-11-26 20:06:28.036 CST [22508] postgres@comercial LOG: sentencia: UPDATE gobierno.solicitudes_cambio SET estado = 'ejecutada' WHERE folio = 'CAM-2026-014' AND estado = 'aprobada';
